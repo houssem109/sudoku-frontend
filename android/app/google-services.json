@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079310250036",
+    "project_id": "sudoku-game-94cf1",
+    "storage_bucket": "sudoku-game-94cf1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079310250036:android:4f88189e95dd160f6e1a61",
+        "android_client_info": {
+          "package_name": "com.example.sudoku_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJiHZiEKDH21laOmmdhJoAsxdDSkd_jWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
