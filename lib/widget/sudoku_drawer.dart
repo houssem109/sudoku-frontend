@@ -82,6 +82,14 @@ class SudokuDrawer extends StatelessWidget {
                   Navigator.pushNamed(context, '/leaderboard');
                 },
               ),
+              ListTile(
+                leading: const Icon(Icons.bar_chart, color: Colors.white),
+                title: const Text("Statistiques", style: TextStyle(color: Colors.white)),
+                onTap: () {
+                  Navigator.pop(context);
+                  Navigator.pushNamed(context, '/stats');
+                },
+              ),
 
               const Divider(color: Colors.white24),
 

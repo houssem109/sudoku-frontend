@@ -23,7 +23,7 @@ class _LoginPageState extends State<LoginPage> {
         const SnackBar(content: Text("Login successful!")),
       );
 
-      // AuthGate will detect login and navigate automatically
+
 
     } catch (e) {
       ScaffoldMessenger.of(context)

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:sudoku_flutter/pages/leaderboard_page.dart';
 import 'package:sudoku_flutter/pages/profile_page.dart';
+import 'package:sudoku_flutter/pages/stats_page.dart';
 import 'auth/RegisterPage.dart';
 import 'auth/auth_gate.dart';
 import 'firebase_options.dart';
@@ -29,7 +30,9 @@ class MyApp extends StatelessWidget {
       '/leaderboard': (_) => const LeaderboardPage(),
         '/register': (_) => const RegisterPage(),
         '/profile': (_) => const ProfilePage(),
-    },
+        '/stats': (_) => const StatsPage(),
+
+      },
     );
   }
 
